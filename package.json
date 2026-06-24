@@ -1,0 +1,32 @@
+{
+  "name": "popular-products-block",
+  "version": "1.0.0",
+  "description": "Display WooCommerce Recent Products",
+  "author": "Wasek Bellah",
+  "license": "ISC",
+  "main": "build/index.js",
+  "scripts": {
+    "lint": "eslint src",
+    "lint:css": "wp-scripts lint-style",
+    "lint:js": "wp-scripts lint-js",
+    "format": "wp-scripts format",
+    "start": "wp-scripts start --webpack-copy-php",
+    "build": "wp-scripts build --webpack-copy-php",
+    "i18n-pot": "wp i18n make-pot . languages/recent-products.pot --exclude=\"src\" && cp ./languages/recent-products.pot ./languages/recent-products-en_US.po",
+    "i18n-json": "wp i18n make-json languages/ --no-purge",
+    "i18n-mo": "wp i18n make-mo languages/",
+    "i18n": "npm run i18n-pot && npm run i18n-json && npm run i18n-mo",
+    "plugin-zip": "wp-scripts plugin-zip",
+    "zip": "zip -r recent-products-block.zip build includes languages public vendor index.php plugin.php readme.txt",
+    "bundle": "gulp clean && npm run lint && npm run build && npm run i18n && find . -name '.DS_Store' -delete && npm run zip",
+    "fs-deploy": "gulp freemius-deploy"
+  },
+  "devDependencies": {
+    "@wordpress/scripts": "^27.9.0",
+    "eslint-webpack-plugin": "^4.2.0",
+    "immer": "^10.1.1"
+  },
+  "dependencies": {
+    "react-router-dom": "^7.12.0"
+  }
+}

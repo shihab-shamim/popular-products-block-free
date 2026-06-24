@@ -1,0 +1,36 @@
+$primaryColor: #4527a4;
+$secondaryColor: #8344c5;
+
+.wppLoader {
+	min-height: 30px;
+	position: relative;
+
+	&.showLoader {
+		.wp-block-wpp-popular-products {
+			opacity: 0.3;
+			z-index: 0;
+		}
+	}
+}
+
+.wppLoading {
+	color: $primaryColor !important;
+	font-size: 21px !important;
+	font-weight: bold !important;
+	display: flex;
+	align-items: center;
+	position: absolute;
+	top: 50%;
+	left: 50%;
+	transform: translate(-50%, -50%);
+	margin: 0;
+	z-index: 1;
+
+	.components-spinner {
+		margin-top: 0;
+		color: $primaryColor;
+	}
+}
+.wppProOverlay{
+	display: none !important;
+}

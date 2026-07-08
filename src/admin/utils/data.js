@@ -156,12 +156,19 @@
 
 		// Changelogs — each list item starts with <strong>Type:</strong> for badges
 		changelogs: [
+				{
+				version: "2.0.",
+				type: "update",
+				list: [
+					
+					"<strong>Update:</strong> Added a modern and intuitive dashboard layout.",
+				],
+			},
 			{
 				version: "2.0.0",
 				type: "update",
 				list: [
 					
-					"<strong>Update:</strong> Added a modern and intuitive dashboard layout.",
 					"<strong>New:</strong> 2+ ready-to-use product templates.",
 				],
 			},

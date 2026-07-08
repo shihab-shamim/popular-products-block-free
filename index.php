@@ -2,7 +2,7 @@
 /**
  * Plugin Name: Popular Products Block
  * Description: Display WooCommerce Popular Products
- * Version: 2.0.0
+ * Version: 2.0.1
  * Author: bPlugins
  * Author URI: https://bplugins.com
  * License: GPLv3
@@ -16,7 +16,7 @@
 if ( !defined( 'ABSPATH' ) ) { exit; }
 
 // Constant
-define( 'WPP_PLUGIN_VERSION', isset( $_SERVER['HTTP_HOST'] ) && ( 'localhost' === $_SERVER['HTTP_HOST'] || 'plugins.local' === $_SERVER['HTTP_HOST'] ) ? time() : '2.0.0' );
+define( 'WPP_PLUGIN_VERSION', isset( $_SERVER['HTTP_HOST'] ) && ( 'localhost' === $_SERVER['HTTP_HOST'] || 'plugins.local' === $_SERVER['HTTP_HOST'] ) ? time() : '2.0.1' );
 define( 'WPP_DIR_URL', plugin_dir_url( __FILE__ ) );
 define( 'WPP_DIR_PATH', plugin_dir_path( __FILE__ ) );
  if ( function_exists( 'ppb_fs' ) ) {
